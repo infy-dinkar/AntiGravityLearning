@@ -1,0 +1,20 @@
+# Core ML/Data Science libraries
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# User Interface
+streamlit>=1.32.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Add your deep learning libraries below if needed:
+# torch>=2.2.0
+# torchvision>=0.17.0
+# tensorflow>=2.15.0
+
+# Flask API Backend
+Flask>=3.0.0
+Flask-Cors>=4.0.0
